@@ -1,4 +1,4 @@
-# Welcome to the `strym` wiki!
+# Python module for real-time streaming, logging, and visualization of CAN data
 
 ## Strym stands STreaming Real-time Yet-another-CAN Messages
 
@@ -9,8 +9,8 @@ __Strym__ is a python package that provides APIs to interface with COMMA.AI pand
 - Python 3.x
 
 ### Note about installation on RASPBERRY PI
-If you are going to install the package on RASPBERRY PI, I highly recommend install Python 3.7 from source as there is no Py3.7 release for Raspberry PI.
-You will also need to install pre-compiled binaries for numpy otherwise you may encounter huge incovnience while building numpy wheels for Raspberry PI.
+If you are going to install the package on RASPBERRY PI, I highly recommend installing Python 3.7 from the source as there is no Py3.7 release for Raspberry Pi.
+You will also need to install pre-compiled binaries for NumPy otherwise you may encounter huge inconvenience while building NumPy wheels for Raspberry PI.
 
 
 ## Hardware Requirements
